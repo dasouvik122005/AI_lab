@@ -1,11 +1,3 @@
-# Artificial Intelligence Laboratory (`R23_YCS5101`) — Questions & Answers
-
-**JIS University — End Semester Practical Examination (ODD 2026)**  
-**Subject:** Artificial Intelligence Laboratory | **Time:** 2 Hrs | **Max. Marks:** 40  
-**Instruction:** Attempt Any TWO Questions
-
----
-
 ## Q.1. Breadth First Search (BFS) and Depth First Search (DFS)
 
 **Question:**  
